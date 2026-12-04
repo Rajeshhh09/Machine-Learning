@@ -1,0 +1,14 @@
+{
+  "scikit_learn_version": "1.5.2",
+  "selected_by": "mean five-fold stratified training macro-F1",
+  "selected_pipeline": "BoW + Logistic Regression",
+  "train_rows": 11541,
+  "test_rows": 2886,
+  "random_state": 42,
+  "test_size": 0.2,
+  "target_classes": [
+    "negative",
+    "neutral",
+    "positive"
+  ]
+}

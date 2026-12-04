@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.nltk_data/
+dataset/Tweets.csv
+archive (7)/
