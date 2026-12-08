@@ -20,6 +20,8 @@ requirements-training.txt      Notebook and experiment dependencies
 
 ## Setup
 
+## Video link :- https://drive.google.com/file/d/1GsIC76FZLdjwP6Icmz8u-SaT46qtSVcY/view?usp=sharing
+
 From the project directory, create and activate a virtual environment and install both dependency sets:
 
 ```powershell
