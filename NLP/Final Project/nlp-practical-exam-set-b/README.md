@@ -251,7 +251,7 @@ Open the local URL displayed in the terminal, usually:
 
 **Repository Name:** nlp-practical-exam-set-b
 
-**Repository URL:** ADD_YOUR_GITHUB_REPOSITORY_URL
+**Repository URL:** (https://github.com/Rajeshhh09/Machine-Learning/tree/main/NLP/Final%20Project/nlp-practical-exam-set-b)
 
 ## 16. Recorded Project Demonstration
 
