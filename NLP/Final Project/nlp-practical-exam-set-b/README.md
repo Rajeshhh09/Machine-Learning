@@ -253,6 +253,8 @@ Open the local URL displayed in the terminal, usually:
 
 **Repository URL:** (https://github.com/Rajeshhh09/Machine-Learning/tree/main/NLP/Final%20Project/nlp-practical-exam-set-b)
 
+** Video Link:- https://drive.google.com/file/d/1XK4G2CyRwXRfHL70gau0BSSwCsL_hXOk/view?usp=sharing **
+
 ## 16. Recorded Project Demonstration
 
 The demonstration video will explain the NLP techniques,
